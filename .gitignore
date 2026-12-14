@@ -1,0 +1,19 @@
+# Материалы курса (видео и архивы, около 3 ГБ)
+/Testing JavaScript and React apps/
+
+# Страховка, если видео или архивы окажутся в другой папке
+*.mp4
+*.zip
+
+# Зависимости и артефакты практических проектов
+node_modules/
+coverage/
+dist/
+build/
+
+# Локальные настройки
+.claude/settings.local.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
